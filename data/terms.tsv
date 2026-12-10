@@ -1,0 +1,397 @@
+term_id	zh	en	ru	head_type	context_id	doc_id	scope_note
+added:0001	气候变化南南合作基金	Climate Change South-South Cooperation Fund	Фонда сотрудничества Юг-Юг в борьбе с изменением климата	verbatim_source_form	five_unfund	five_principles_2024	
+added:0004	工业互联网	Industrial Internet	промышленного Интернета	verbatim_source_form	add_industrial_internet	government_work_report_2023	
+added:0005	生物多样性保护	Biodiversity protection	защита биоразнообразия	verbatim_source_form	add_biodiversity	government_work_report_2023	
+added:0006	生态保护补偿制度	system of compensation for ecological conservation	система компенсации природоохранных затрат	verbatim_source_form	add_biodiversity	government_work_report_2023	
+added:0007	河湖长制、林长制	systems of river, lake, and forest chiefs	институт кураторов экологического состояния рек, озер и лесов	verbatim_source_form	g23_ecosystems	government_work_report_2023	
+added:0008	财政可持续	fiscal sustainability	финансовую устойчивость	verbatim_source_form	review4_60e44be47c9d84f3	government_work_report_2024	This entry concerns government budgets and fiscal policy, not corporate finance or general financial services.
+added:0009	财政政策空间	fiscal policy space	пространство, открытое для принятия новых мер финансового регулирования	verbatim_source_form	review4_60e44be47c9d84f3	government_work_report_2024	This entry concerns government budgets and fiscal policy, not corporate finance or general financial services.
+added:0010	超长期特别国债	ultra-long special treasury bonds	сверхдолгосрочные специальные гособлигации	verbatim_source_form	review4_a558a24789d64e51	government_work_report_2024	
+added:0011	清洁能源伙伴关系	clean energy partnerships	партнерство в области чистой энергии	verbatim_source_form	review4_c232d4ba580371bf	global_development_dialogue_2022	
+ramt:0001	“一带一路”倡议	Belt and Road Initiative	инициатива «Один пояс и один путь»	editorial_normalized_or_template	r19_fund	report_19th_2017	
+ramt:0003	一个中国原则	"one-China
+principle"	принципа единого Китая	verbatim_source_form	r19_taiwan	report_19th_2017	
+ramt:0004	一国两制	one country, two systems	одна страна ‐ два строя	verbatim_source_form	r19_onecountry	report_19th_2017	
+ramt:0005	不忘初心，牢记使命	Remain true to our original aspiration and keep our mission firmly in mind	оставаясь верными нашей первоначальной цели и ни на минуту не забывая о нашей миссии	verbatim_source_form	r19_aspiration	report_19th_2017	
+ramt:0007	中华民族伟大复兴	rejuvenation of the Chinese nation	великого возрождения китайской нации	verbatim_source_form	third_plenum_20th_2024:centenary	third_plenum_20th_2024	
+ramt:0008	中国人民	Chinese people	китайского народа	verbatim_source_form	r19_mission	report_19th_2017	
+ramt:0009	中国梦	Chinese Dream	китайской мечты	verbatim_source_form	r19_dream	report_19th_2017	
+ramt:0010	为中国人民谋幸福，为中华民族谋复兴	seek happiness for the Chinese people and rejuvenation for the Chinese nation	борьба за счастье китайского народа и возрождение китайской нации	verbatim_source_form	r19_mission	report_19th_2017	
+ramt:0011	九二共识	1992 Consensus	Договоренностей 1992 года	verbatim_source_form	r19_taiwan	report_19th_2017	
+ramt:0012	人民军队	people's armed forces	народной армией	verbatim_source_form	third_plenum_20th_2024:army	third_plenum_20th_2024	
+ramt:0013	人类命运共同体	human community with a shared future	сообщества единой судьбы человечества	verbatim_source_form	review4_a37c0569bf96d90c	third_plenum_20th_2024	
+ramt:0014	以人民为中心的发展思想	vision of making development people-centered	концепцию развития, в которой народ занимает центральное место	verbatim_source_form	r19_peoplecentered	report_19th_2017	
+ramt:0015	以零容忍态度惩治腐败	show zero tolerance for corruption	стоять на позиции нулевой терпимости при наказании коррупционеров	verbatim_source_form	r19_corruption	report_19th_2017	
+ramt:0016	管党治党	self-governance	внутрипартийное управление	verbatim_source_form	review4_8c8c55937393fa21	report_19th_2017	Restrict this entry to the Communist Party of China's internal organizational development and governance, not local autonomy or autonomy of organizations in general.
+ramt:0017	党中央	Party Central Committee	ЦК КПК	verbatim_source_form	third_plenum_20th_2024:centralized	third_plenum_20th_2024	
+ramt:0019	党总揽全局、协调各方	the Party exercises overall leadership and coordinates work in all areas	партии, полностью контролирующей ситуацию в целом и координирующей деятельность всех сторон	verbatim_source_form	r19_coordination	report_19th_2017	
+ramt:0020	党的纪律	Party discipline	партийную дисциплину	verbatim_source_form	r19_partydiscipline	report_19th_2017	
+ramt:0021	党的领导	Party's leadership	руководство со стороны КПК	verbatim_source_form	third_plenum_20th_2024:party_leadership	third_plenum_20th_2024	
+ramt:0022	党章	Party Constitution	Уставом партии	verbatim_source_form	t3_constitution	third_plenum_20th_2024	
+ramt:0023	全面从严治党	full and rigorous Party self-governance	всестороннее устрожение внутрипартийного управления	verbatim_source_form	third_plenum_20th_2024:diplomacy	third_plenum_20th_2024	
+ramt:0024	依法治国	law-based governance	верховенства закона в государственном управлении	verbatim_source_form	third_plenum_20th_2024:principles	third_plenum_20th_2024	
+ramt:0026	全面推进依法治国	fully advance the law-based governance of China	стимулировать всестороннее соблюдение принципа верховенства закона в государственном управлении	editorial_normalized_or_template	review4_de9a655dcedc8c11	party_constitution_2022	
+ramt:0027	全面深化改革	Deepening Reform Comprehensively	всестороннем углублении реформ	verbatim_source_form	third_plenum_20th_2024:resolution	third_plenum_20th_2024	
+ramt:0028	公平正义	fairness and justice	равенство и справедливость	verbatim_source_form	third_plenum_20th_2024:justice	third_plenum_20th_2024	
+ramt:0029	创新	innovative	инновационному	verbatim_source_form	r19_innovation	report_19th_2017	This entry is an adjectival modifier of development or similar nouns. Adapt its grammatical form when an independent noun is needed.
+ramt:0030	解决重大矛盾	address major conflicts	устранять наисложнейшие противоречия	verbatim_source_form	r19_contradictions	report_19th_2017	
+ramt:0031	十八大	18th National Congress	XVIII съезда КПК	verbatim_source_form	r19_18congress	report_19th_2017	
+ramt:0032	创新型国家	country of innovators	государства инновационного типа	verbatim_source_form	review4_6b1c8030469e0d79	report_19th_2017	
+ramt:0033	国家安全	national security	национальная безопасность	verbatim_source_form	third_plenum_20th_2024:security	third_plenum_20th_2024	
+ramt:0034	国家治理体系和治理能力	China's system and capacity for governance	системы и потенциала государственного управления	verbatim_source_form	third_plenum_20th_2024:governance	third_plenum_20th_2024	
+ramt:0035	国防	national defense	национальной обороны	verbatim_source_form	third_plenum_20th_2024:defense	third_plenum_20th_2024	
+ramt:0036	国防和军队	national defense and the armed forces	национальной обороны и вооруженных сил	verbatim_source_form	third_plenum_20th_2024:defense	third_plenum_20th_2024	
+ramt:0037	坚持稳中求进工作总基调	adhere to the general principle of pursuing progress while ensuring stability	придерживаться основного алгоритма работы – поступательного движения вперед при поддержании стабильности	verbatim_source_form	review4_0b6992888ef113cc	third_plenum_20th_2024	
+ramt:0038	外交政策	foreign policy	внешней политики	verbatim_source_form	review4_a37c0569bf96d90c	third_plenum_20th_2024	
+ramt:0039	独立自主的和平外交政策	independent foreign policy of peace	независимой и самостоятельной мирной внешней политики	verbatim_source_form	review4_a37c0569bf96d90c	third_plenum_20th_2024	
+ramt:0040	夺取新时代中国特色社会主义伟大胜利	strive for the great success of socialism with Chinese characteristics for a new era	одержать великую победу социализма с китайской спецификой в новую эпоху	verbatim_source_form	r19_dream	report_19th_2017	
+ramt:0041	实体经济	real economy	реального сектора экономики	verbatim_source_form	third_plenum_20th_2024:integration	third_plenum_20th_2024	
+ramt:0042	实现中华民族伟大复兴的中国梦	realize the Chinese Dream of national rejuvenation	реализацию китайской мечты о великом возрождении китайской нации	verbatim_source_form	r19_dream	report_19th_2017	
+ramt:0043	实现中华民族伟大复兴的中国梦	realize the Chinese Dream of national rejuvenation	реализацию китайской мечты о великом возрождении китайской нации	verbatim_source_form	r19_dream	report_19th_2017	
+ramt:0044	实现伟大梦想	Realizing our great dream	осуществления великой мечты	verbatim_source_form	r19_greatdream	report_19th_2017	
+ramt:0045	坚决反对一切分裂祖国的行为	staunchly oppose all attempts to split China	непреклонно бороться с любыми действиями, направленными на раскол Китая	editorial_normalized_or_template	r19_nationalinterests	report_19th_2017	
+ramt:0046	永远把人民对美好生活的向往作为奋斗目标	The aspirations of the people to live a better life must always be the focus of our efforts	Неизменно рассматривая реализацию мечты народа о прекрасной жизни как цель борьбы	verbatim_source_form	r19_betterlife	report_19th_2017	
+ramt:0047	党的建设	Party building	партийного строительства	verbatim_source_form	third_plenum_20th_2024:partybuilding	third_plenum_20th_2024	
+ramt:0048	推动两岸关系和平发展	promoted the peaceful development of cross-Straits relations	стимулировалось мирное развитие отношений двух берегов Тайваньского пролива	verbatim_source_form	r19_taiwan	report_19th_2017	
+ramt:0049	推进全面依法治国	fully advance the law-based governance of China	стимулировать всестороннее соблюдение принципа верховенства закона в государственном управлении	editorial_normalized_or_template	review4_de9a655dcedc8c11	party_constitution_2022	
+ramt:0050	改革	Reform	реформ	verbatim_source_form	v1_resolution	third_plenum_20th_2024	
+ramt:0051	改革开放	reform and opening up	реформ и открытости	verbatim_source_form	third_plenum_20th_2024:reform_opening	third_plenum_20th_2024	
+ramt:0054	新常态	new normal	новое нормальное состояние	verbatim_source_form	r19_newnormal	report_19th_2017	
+ramt:0055	新时代	New Era	новой эпохи	verbatim_source_form	review4_174d39ce170bd43b	third_plenum_20th_2024	
+ramt:0056	习近平新时代中国特色社会主义思想	Xi Jinping Thought on Socialism with Chinese Characteristics for a New Era	идеи Си Цзиньпина о социализме с китайской спецификой новой эпохи	verbatim_source_form	review4_174d39ce170bd43b	third_plenum_20th_2024	
+ramt:0057	民族复兴	national rejuvenation	национального возрождения	verbatim_source_form	third_plenum_20th_2024:rejuvenation	third_plenum_20th_2024	
+ramt:0058	现代化	Modernization	модернизации	verbatim_source_form	v1_resolution	third_plenum_20th_2024	
+ramt:0059	生态文明	ecological civilization	экологической цивилизации	verbatim_source_form	review4_c6f1f2867f8e5a2d	report_19th_2017	
+ramt:0060	建设生态文明	Building an ecological civilization	Формирование экологической цивилизации	verbatim_source_form	review4_8bd398e70661677f	report_19th_2017	
+ramt:0061	社会主义现代化建设	socialist modernization	социалистической модернизации	verbatim_source_form	r19_socialistmodern	report_19th_2017	
+ramt:0062	社会生产力	productive forces	общественные производительные силы	verbatim_source_form	review4_58e30dcf0d9f6c40	third_plenum_20th_2024	
+ramt:0063	科技	science and technology	наука и техника	verbatim_source_form	third_plenum_20th_2024:science	third_plenum_20th_2024	
+ramt:0064	新发展理念	new development philosophy	новой концепцией развития	verbatim_source_form	third_plenum_20th_2024:newphilosophy	third_plenum_20th_2024	
+ramt:0066	“三个代表”重要思想	Theory of Three Represents	важных идей тройного представительства	verbatim_source_form	review4_174d39ce170bd43b	third_plenum_20th_2024	
+ramt:0068	中华民族伟大复兴	rejuvenation of the Chinese nation	великого возрождения китайской нации	verbatim_source_form	third_plenum_20th_2024:centenary	third_plenum_20th_2024	
+ramt:0069	中国共产党集体智慧的结晶	a crystallization of the collective wisdom of the Communist Party of China	квинтэссенцию коллективной мудрости Коммунистической партии Китая	verbatim_source_form	pc_collectivewisdom	party_constitution_2022	
+ramt:0070	中国特色社会主义	Socialism with Chinese Characteristics	социализме с китайской спецификой	verbatim_source_form	review4_174d39ce170bd43b	third_plenum_20th_2024	
+ramt:0071	中国特色社会主义制度	system of socialism with Chinese characteristics	социалистического строя с китайской спецификой	verbatim_source_form	third_plenum_20th_2024:governance	third_plenum_20th_2024	
+ramt:0072	中央委员会	Central Committee of the Communist Party of China	Центрального Комитета	verbatim_source_form	r19_cc	report_19th_2017	
+ramt:0073	中央政治局	Political Bureau of the Central Committee	Политбюро ЦК	verbatim_source_form	third_plenum_20th_2024:preside	third_plenum_20th_2024	
+ramt:0074	中央纪律检查委员会	Central Commission for Discipline Inspection	Центральной комиссии по проверке дисциплины	verbatim_source_form	t3_discipline	third_plenum_20th_2024	
+ramt:0075	习近平新时代中国特色社会主义思想	Xi Jinping Thought on Socialism with Chinese Characteristics for a New Era	идеи Си Цзиньпина о социализме с китайской спецификой новой эпохи	verbatim_source_form	review4_174d39ce170bd43b	third_plenum_20th_2024	
+ramt:0076	人民民主专政	people's democratic dictatorship	демократической диктатуры народа	verbatim_source_form	r19_dictatorship	report_19th_2017	
+ramt:0077	党必须长期坚持的指导思想	a guiding ideology that the Party must uphold in the long term	руководящие идеи которыми партия обязана руководствоваться длительное время	verbatim_source_form	pc_guidingideology	party_constitution_2022	
+ramt:0078	党的全国代表大会	National Congress of the Party	Всекитайский съезд партии	editorial_normalized_or_template	pc_nationalcongress:v3	party_constitution_2022	
+ramt:0079	党的基本路线	Party's basic line	основной линии партии	verbatim_source_form	r19_contextline	report_19th_2017	
+ramt:0080	党的建设	Party building	партийного строительства	verbatim_source_form	third_plenum_20th_2024:partybuilding	third_plenum_20th_2024	
+ramt:0081	党的自我革命	Party's self-reform	революционных самопреобразований партии	verbatim_source_form	third_plenum_20th_2024:self_reform	third_plenum_20th_2024	
+ramt:0082	党的领导	Party's leadership	руководство со стороны КПК	verbatim_source_form	third_plenum_20th_2024:party_leadership	third_plenum_20th_2024	
+ramt:0083	党组织	Party organizations	партийные организации	editorial_normalized_or_template	review4_d386ab1656793cf0	report_19th_2017	
+ramt:0085	十三届四中全会	Fourth Plenary Session of the 13th Central Committee of the Communist Party of China	4-го пленума ЦК 13-го созыва	verbatim_source_form	pc_plenum13	party_constitution_2022	
+ramt:0086	十六大	16th National Congress of the CPC	XVI съезд КПК	editorial_normalized_or_template	r19_congress16:v3	report_19th_2017	
+ramt:0087	反腐败工作	efforts to combat corruption	работы по борьбе с коррупцией	verbatim_source_form	pc_anticorruption	party_constitution_2022	
+ramt:0089	同各种违纪违法行为作斗争	fight against all violations of Party discipline or state law	борьбу со всякими нарушениями дисциплины и законов	verbatim_source_form	pc_violations	party_constitution_2022	
+ramt:0090	实现共产主义	realizing Communism	реализацию коммунизма	verbatim_source_form	r19_communism	report_19th_2017	
+ramt:0091	接受监督	accepted oversight	подчинялись контролю	verbatim_source_form	g24_oversight	government_work_report_2024	
+ramt:0092	独立自主	independent	независимой и самостоятельной	verbatim_source_form	review4_a37c0569bf96d90c	third_plenum_20th_2024	
+ramt:0093	社会主义制度	socialist system	социалистический строй	verbatim_source_form	r19_system_first	report_19th_2017	
+ramt:0094	社会主义现代化强国	great modern socialist country	модернизированной социалистической державы	verbatim_source_form	third_plenum_20th_2024:centenary	third_plenum_20th_2024	
+ramt:0096	社会组织	social organizations	общественных организаций	verbatim_source_form	review4_3b05cfeb4cf6f737	report_19th_2017	
+ramt:0097	科学发展观	Scientific Outlook on Development	научной концепции развития	verbatim_source_form	review4_174d39ce170bd43b	third_plenum_20th_2024	
+ramt:0098	积累了治党治国新的宝贵经验	gathered valuable new experience in governing the Party and the country	накопили новый ценнейший опыт управления партией и государством	verbatim_source_form	pc_plenum13	party_constitution_2022	
+ramt:0099	经济建设	economic development	экономическое строительство	verbatim_source_form	r19_basiccourse	report_19th_2017	
+ramt:0100	维护世界和平	preserving world peace	защищать мир во всем мире	verbatim_source_form	r19_worldpeace	report_19th_2017	
+ramt:0101	人民群众	the people	народными массами	verbatim_source_form	r19_partyties	report_19th_2017	
+ramt:0102	解放思想、实事求是	free our minds, seek truth from facts	раскрепощать сознание, реалистически подходить к делу	verbatim_source_form	review4_0b6992888ef113cc	third_plenum_20th_2024	
+ramt:0103	中国式现代化	Chinese Modernization	китайской модернизации	verbatim_source_form	third_plenum_20th_2024:resolution	third_plenum_20th_2024	
+ramt:0104	听取和讨论工作报告	hear and discuss a work report	заслушать и обсудить отчет о работе	editorial_normalized_or_template	t3_report_resolution	third_plenum_20th_2024	
+ramt:0105	审议通过《决定》	consider and adopt the Resolution	рассмотреть и принять Решение	editorial_normalized_or_template	t3_report_resolution	third_plenum_20th_2024	
+ramt:0106	对外开放	opening to the outside world	открытости внешнему миру	verbatim_source_form	third_plenum_20th_2024:opening	third_plenum_20th_2024	
+ramt:0107	新发展理念	new development philosophy	новой концепцией развития	verbatim_source_form	third_plenum_20th_2024:newphilosophy	third_plenum_20th_2024	
+ramt:0108	由中央政治局主持	Political Bureau of the Central Committee presided over the meeting	проходил под председательством Политбюро ЦК	verbatim_source_form	t3_meeting	third_plenum_20th_2024	
+ramt:0109	社会主义现代化强国	great modern socialist country	модернизированной социалистической державы	verbatim_source_form	third_plenum_20th_2024:centenary	third_plenum_20th_2024	
+ramt:0110	社会公平正义	social fairness and justice	социальное равенство и справедливость	verbatim_source_form	third_plenum_20th_2024:justice	third_plenum_20th_2024	
+ramt:0111	高质量发展	high-quality development	высококачественное развитие	verbatim_source_form	third_plenum_20th_2024:quality	third_plenum_20th_2024	
+ramt:0112	国家治理体系和治理能力现代化	modernize China's system and capacity for governance	модернизации системы и потенциала государственного управления	verbatim_source_form	third_plenum_20th_2024:governance	third_plenum_20th_2024	
+ramt:0113	“十五五”时期	15th Five-Year Plan period	период 15-й пятилетки	verbatim_source_form	p4_goals	fourth_plenum_20th_2025	
+ramt:0114	“十五五”规划	15th Five-Year Plan	15-й пятилетней программы	verbatim_source_form	third_plenum_20th_2024:fiveyear	third_plenum_20th_2024	
+ramt:0115	中国式现代化	Chinese Modernization	китайской модернизации	verbatim_source_form	third_plenum_20th_2024:resolution	third_plenum_20th_2024	
+ramt:0116	中央委员会委员	Central Committee members	члены Центрального Комитета	editorial_normalized_or_template	pc_ccmembers	party_constitution_2022	
+ramt:0117	中央委员会总书记	General Secretary of the Central Committee	Генеральный секретарь ЦК КПК	verbatim_source_form	third_plenum_20th_2024:secretary	third_plenum_20th_2024	
+ramt:0118	中央政治局	Political Bureau of the Central Committee	Политбюро ЦК	verbatim_source_form	third_plenum_20th_2024:preside	third_plenum_20th_2024	
+ramt:0119	以中国式现代化全面推进强国建设、民族复兴伟业	build a great country and move toward national rejuvenation on all fronts through Chinese modernization	всестороннего содействия великому делу построения могущественной державы и национального возрождения за счет китайской модернизации	verbatim_source_form	third_plenum_20th_2024:rejuvenation	third_plenum_20th_2024	
+ramt:0120	作了重要讲话	delivered important addresses	выступил на пленуме с важными речами	verbatim_source_form	t3_meeting	third_plenum_20th_2024	
+ramt:0121	候补中央委员	alternate members of the Central Committee	кандидатов в члены ЦК	verbatim_source_form	third_plenum_20th_2024:alternate	third_plenum_20th_2024	
+ramt:0122	以习近平同志为核心的党中央	Party Central Committee with Comrade Xi Jinping at its core	ЦК КПК, ядром которого является товарищ Си Цзиньпин	verbatim_source_form	third_plenum_20th_2024:final_rally	third_plenum_20th_2024	
+ramt:0123	党中央	Party Central Committee	ЦК КПК	verbatim_source_form	third_plenum_20th_2024:centralized	third_plenum_20th_2024	
+ramt:0124	党的二十大	20th National Party Congress	XX съезда КПК	verbatim_source_form	review2_20th_congress:v3	third_plenum_20th_2024	
+ramt:0125	新发展格局	a new pattern of development	новой архитектоники развития	verbatim_source_form	p4_pattern	fourth_plenum_20th_2025	
+ramt:0126	集中统一领导	centralized, unified leadership	единое централизованное руководство	verbatim_source_form	third_plenum_20th_2024:centralized	third_plenum_20th_2024	
+ramt:0127	基本实现社会主义现代化	socialist modernization is basically realized	в основном осуществить социалистическую модернизацию	verbatim_source_form	review4_672784d31ebebbc4	report_19th_2017	
+ramt:0128	乡村全面振兴	all-around rural revitalization	всестороннему подъему села	verbatim_source_form	review4_c9342578e0b89f0e	third_plenum_20th_2024	
+ramt:0129	乡村振兴	rural revitalization	подъема села	verbatim_source_form	government_work_report_2023:g23_rural	government_work_report_2023	
+ramt:0130	乡村振兴战略	rural revitalization strategy	стратегию подъема села	verbatim_source_form	government_work_report_2023:g23_rural	government_work_report_2023	
+ramt:0131	“五位一体”总体布局	Five-Sphere Integrated Plan	общей схемы пятиединого строительства	verbatim_source_form	review4_4b0e4ff382ef955a	third_plenum_20th_2024	
+ramt:0132	人才强国战略	strategy of developing a quality workforce	стратегию наращивания государственной мощи за счет кадров	verbatim_source_form	third_plenum_20th_2024:strategies	third_plenum_20th_2024	Restrict this entry to China's national strategy concerning talent, not a general organizational staff-development project.
+ramt:0133	供给侧结构性改革	supply-side structural reform	структурные реформы в сфере предложения	verbatim_source_form	third_plenum_20th_2024:supply	third_plenum_20th_2024	
+ramt:0134	依法治国	law-based governance	верховенства закона в государственном управлении	verbatim_source_form	third_plenum_20th_2024:principles	third_plenum_20th_2024	
+ramt:0135	社会保障体系	social security system	систему социального обеспечения	verbatim_source_form	third_plenum_20th_2024:welfare	third_plenum_20th_2024	
+ramt:0136	党风廉政建设	improve Party conduct, build integrity	улучшению партийного стиля и созданию неподкупного аппарата	verbatim_source_form	third_plenum_20th_2024:integrity	third_plenum_20th_2024	
+ramt:0137	兜底性民生建设	provide a cushion for those most in need	работу, направленную на закрепление минимальных социальных гарантий	verbatim_source_form	t3_safetynet	third_plenum_20th_2024	
+ramt:0138	全过程人民民主	whole-process people's democracy	народной демократии во всем процессе	verbatim_source_form	review4_4149d0e18cabeaf3	third_plenum_20th_2024	
+ramt:0139	创新驱动发展战略	innovation-driven development strategy	стратегию стимулирования развития за счет инноваций	verbatim_source_form	third_plenum_20th_2024:strategies	third_plenum_20th_2024	
+ramt:0140	制度型开放	institutional opening up	открытость на институциональном уровне	verbatim_source_form	third_plenum_20th_2024:institutional	third_plenum_20th_2024	
+ramt:0141	加强宣传思想文化工作	improving public communication and cultural work	усилена работа в сфере пропаганды, идеологии и культуры	verbatim_source_form	p4_culturework	fourth_plenum_20th_2025	
+ramt:0142	区域协调发展战略	coordinated regional development strategy	стратегии согласованного развития регионов	verbatim_source_form	third_plenum_20th_2024:regional	third_plenum_20th_2024	
+ramt:0143	反腐败斗争	fight corruption	борьбу с коррупцией	verbatim_source_form	third_plenum_20th_2024:integrity	third_plenum_20th_2024	
+ramt:0144	“四个全面”战略布局	Four-Pronged Comprehensive Strategy	четырехаспектную всестороннюю стратегическую концепцию	verbatim_source_form	review4_4b0e4ff382ef955a	third_plenum_20th_2024	
+ramt:0145	建设更高水平平安中国	advancing the Peaceful China Initiative to a higher level	строительстве «Спокойного Китая» еще более высокого уровня	verbatim_source_form	third_plenum_20th_2024:beautifulpeaceful	third_plenum_20th_2024	
+ramt:0146	建设现代化经济体系	develop a modernized economy	Создание модернизированной экономической системы	verbatim_source_form	r19_economy	report_19th_2017	
+ramt:0147	建设美丽中国	building a Beautiful China	строительстве «Прекрасного Китая»	verbatim_source_form	third_plenum_20th_2024:beautifulpeaceful	third_plenum_20th_2024	
+ramt:0148	引导非公有制经济发展	guide the development of the non-public sector	направлять развитие необщественного сектора	verbatim_source_form	v1_ownership	third_plenum_20th_2024	
+ramt:0149	提升国家创新体系整体效能	boost the overall performance of China's innovation system	повышать общую эффективность государственной инновационной системы	verbatim_source_form	third_plenum_20th_2024:innovation_system	third_plenum_20th_2024	
+ramt:0150	新质生产力	new quality productive forces	производительных сил нового качества	verbatim_source_form	third_plenum_20th_2024:integration	third_plenum_20th_2024	
+ramt:0151	毫不动摇巩固和发展公有制经济	unswervingly consolidate and develop the public sector	неуклонно укреплять и развивать общественный сектор экономики	verbatim_source_form	third_plenum_20th_2024:ownership	third_plenum_20th_2024	
+ramt:0153	中国特色大国外交	major-country diplomacy with Chinese characteristics	дипломатию мировой державы с китайской спецификой	verbatim_source_form	third_plenum_20th_2024:diplomacy	third_plenum_20th_2024	
+ramt:0154	深化供给侧结构性改革	deepen supply-side structural reform	углублять структурные реформы в сфере предложения	verbatim_source_form	third_plenum_20th_2024:supply	third_plenum_20th_2024	
+ramt:0155	深化医药卫生体制改革	further reform the medical and healthcare systems	углублять реформу системы медобслуживания, фармацевтики и здравоохранения	verbatim_source_form	third_plenum_20th_2024:welfare	third_plenum_20th_2024	
+ramt:0156	深化科技体制改革	further reform the management system for science and technology	углубления реформы научно‐технической системы	verbatim_source_form	r19_sciencereform	report_19th_2017	
+ramt:0157	深化金融体制改革	deepen institutional reform in the financial sector	Активнее продвигать реформу финансовой системы	verbatim_source_form	r19_financialreform	report_19th_2017	
+ramt:0159	社会主义市场经济体制	socialist market economy	система социалистической рыночной экономики	verbatim_source_form	third_plenum_20th_2024:market	third_plenum_20th_2024	
+ramt:0160	社会治理	social governance	социального управления	verbatim_source_form	third_plenum_20th_2024:social_governance	third_plenum_20th_2024	
+ramt:0161	科技创新	scientific and technological innovation	научно-технические инновации	verbatim_source_form	government_work_report_2022:g22_science	government_work_report_2022	
+ramt:0162	制度型开放	institutional opening up	открытость на институциональном уровне	verbatim_source_form	third_plenum_20th_2024:institutional	third_plenum_20th_2024	
+ramt:0163	统一大市场	unified national market	единый всекитайский рынок	verbatim_source_form	v1_unifiedmarket	third_plenum_20th_2024	This entry refers to a unified market across the whole of China. Preserve the national scope; do not apply it to an arbitrary local or regional market.
+ramt:0164	统筹发展和安全	ensure both development and security	Обеспечение развития и безопасности на основе единого планирования	verbatim_source_form	r19_devsecurity	report_19th_2017	
+ramt:0165	党的团结统一	Party's solidarity and unity	сплоченность и единство партии	verbatim_source_form	third_plenum_20th_2024:education	third_plenum_20th_2024	
+ramt:0166	扩大高水平对外开放	promote high-standard opening up	на высоком уровне расширять открытость внешнему миру	verbatim_source_form	p4_opening	fourth_plenum_20th_2025	
+ramt:0167	法治国家、法治政府、法治社会一体建设	integrated development of rule of law for the country, the government, and society	интегрированное создание правового государства, правового правительства и правового общества	verbatim_source_form	r19_rulelaw3	report_19th_2017	
+ramt:0168	四项基本原则	Four Cardinal Principles	четырех основных принципов	verbatim_source_form	r19_basiccourse	report_19th_2017	
+ramt:0169	高水平社会主义市场经济体制	high-standard socialist market economy	система социалистической рыночной экономики высокого уровня	verbatim_source_form	third_plenum_20th_2024:market	third_plenum_20th_2024	
+ramt:0170	全国统一大市场	unified national market	единый всекитайский рынок	verbatim_source_form	third_plenum_20th_2024:unifiedmarket	third_plenum_20th_2024	
+ramt:0171	人民当家作主	people run the country	положения народа как хозяина страны	verbatim_source_form	review4_1e97a1d63fef19ff	third_plenum_20th_2024	
+ramt:0172	党风廉政建设和反腐败斗争	improve Party conduct, build integrity, and fight corruption	работу по улучшению партийного стиля и созданию неподкупного аппарата, а также борьбу с коррупцией	verbatim_source_form	third_plenum_20th_2024:integrity	third_plenum_20th_2024	
+ramt:0173	坚持党的全面领导	upholding the Party's overall leadership	отстаивать всестороннее руководство со стороны КПК	verbatim_source_form	third_plenum_20th_2024:principles	third_plenum_20th_2024	
+ramt:0174	坚持以人民为中心	taking a people-centered approach	неизменно отводить народу центральное место	verbatim_source_form	third_plenum_20th_2024:principles	third_plenum_20th_2024	
+ramt:0175	坚持守正创新	upholding fundamental principles and breaking new ground	отстаивать основополагающие принципы и внедрять инновации	verbatim_source_form	third_plenum_20th_2024:principles	third_plenum_20th_2024	
+ramt:0176	毫不动摇鼓励、支持、引导非公有制经济发展	unswervingly encourage, support, and guide the development of the non-public sector	неизменно поощрять, поддерживать и направлять развитие необщественного сектора	verbatim_source_form	third_plenum_20th_2024:ownership	third_plenum_20th_2024	
+ramt:0177	两个确立	establishing Comrade Xi Jinping's core position on the Party Central Committee and in the Party as a whole and establishing the guiding role of Xi Jinping Thought on Socialism with Chinese Characteristics for a New Era	утверждения статуса товарища Си Цзиньпина как руководящего ядра ЦК КПК и партии в целом, руководящего положения идей Си Цзиньпина о социализме с китайской спецификой новой эпохи	verbatim_source_form	third_plenum_20th_2024:two_establishes	third_plenum_20th_2024	
+ramt:0178	两个维护	uphold Comrade Xi Jinping's core position on the Party Central Committee and in the Party as a whole and uphold the Central Committee's authority and its centralized, unified leadership	решительно отстаивать статус генерального секретаря Си Цзиньпина как руководящего ядра ЦК КПК и партии в целом, неукоснительно защищать авторитет ЦК КПК и поддерживать его единое централизованное руководство	verbatim_source_form	third_plenum_20th_2024:consciousness_confidence_upholds	third_plenum_20th_2024	
+ramt:0179	科技自立自强	scientific and technological self-reliance and strength	научно-технической самостоятельности и самодостаточности	verbatim_source_form	p4_goals	fourth_plenum_20th_2025	
+ramt:0180	第二个百年奋斗目标	Second Centenary Goal	намеченной к столетию КНР цели	verbatim_source_form	third_plenum_20th_2024:centenary	third_plenum_20th_2024	
+ramt:0181	统筹国内国际两个大局	Keeping in mind both domestic and international imperatives	Комплексно учитывая внутреннюю и внешнюю обстановку	verbatim_source_form	review4_4b0e4ff382ef955a	third_plenum_20th_2024	
+ramt:0182	扩大内需	expanding domestic demand	расширение внутреннего спроса	verbatim_source_form	p4_domesticdemand	fourth_plenum_20th_2025	
+ramt:0183	有效市场和有为政府相结合	interplay between an efficient market and a well-functioning government	тесного взаимодействия между эффективным рынком и деятельным правительством	verbatim_source_form	p4_marketgovernment	fourth_plenum_20th_2025	
+ramt:0184	总体国家安全观	holistic approach to national security	всеобъемлющую концепцию национальной безопасности	verbatim_source_form	third_plenum_20th_2024:holistic	third_plenum_20th_2024	
+ramt:0185	绿水青山就是金山银山的理念	the understanding that lucid waters and lush mountains are invaluable assets	"концепцию ""зеленые горы и изумрудные воды ‐ бесценное сокровище"""	editorial_normalized_or_template	r19_lucid	report_19th_2017	
+ramt:0187	习近平强军思想	Xi Jinping Thought on Strengthening the Military	идеи Си Цзиньпина об укреплении армии	verbatim_source_form	review4_c1eaf0e161713488	fourth_plenum_20th_2025	
+ramt:0188	坚持党对人民军队绝对领导	ensure that the Party exercises absolute leadership over the people's armed forces	Отстаивать абсолютное руководство народной армией со стороны партии	verbatim_source_form	review4_95fc2da48ec5c39e	fourth_plenum_20th_2025	
+ramt:0189	主权、安全、发展利益	sovereignty, security, and development interests	государственный суверенитет, безопасность и интересы развития	verbatim_source_form	r19_nationalinterests	report_19th_2017	
+ramt:0190	以党的自我革命引领社会革命	use the Party's own transformation to steer social transformation	направлении социальных преобразований с помощью революционных самопреобразований партии	verbatim_source_form	third_plenum_20th_2024:self_transform	third_plenum_20th_2024	
+ramt:0192	我国社会主要矛盾已经转化为人民日益增长的美好生活需要和不平衡不充分的发展之间的矛盾	the principal contradiction facing Chinese society has evolved. What we now face is the contradiction between unbalanced and inadequate development and the people's ever-growing needs for a better life	противоречие между постоянно растущими потребностями народа в прекрасной жизни и неравномерностью и неполнотой развития уже стало основным противоречием китайского общества	verbatim_source_form	r19_contradiction	report_19th_2017	
+ramt:0193	中国特色社会主义进入新时代	socialism with Chinese characteristics has entered a new era	вступления социализма с китайской спецификой в новую эпоху	verbatim_source_form	r19_era	report_19th_2017	
+ramt:0195	社会主义初级阶段	primary stage of socialism	начальной стадии социализма	verbatim_source_form	r19_stage	report_19th_2017	
+ramt:0196	综合国力	composite national strength	совокупной мощи государства	verbatim_source_form	r19_nationalstrength	report_19th_2017	
+ramt:0197	着力解决好发展不平衡不充分问题	devote great energy to addressing development's imbalances and inadequacies	прилагать особые усилия для правильного разрешения проблемы неравномерности и неполноты развития	verbatim_source_form	r19_imbalances	report_19th_2017	
+ramt:0198	更好推动人的全面发展、社会全面进步	be better placed to promote well-rounded human development and all-round social progress	активнее способствовать всестороннему развитию личности и всестороннему прогрессу общества	editorial_normalized_or_template	r19_imbalances	report_19th_2017	
+ramt:0199	以经济建设为中心	fulfilling the central task of economic development	рассматривая экономическое строительство как центральную задачу	verbatim_source_form	r19_basiccourse	report_19th_2017	
+ramt:0201	牢牢把握社会主义初级阶段这个基本国情	be completely clear about the primary stage of socialism as the fundamental dimension of our national context	четко понимать реалию нахождения Китая на начальной стадии социализма	editorial_normalized_or_template	r19_contextline	report_19th_2017	
+ramt:0202	四个意识	awareness of the need to maintain political integrity, think in big-picture terms, follow the leadership core, and keep in alignment with the central Party leadership	политическое сознание, сознание интересов целого, сознание ядра и сознание равнения	editorial_normalized_or_template	third_plenum_20th_2024:consciousness_confidence_upholds	third_plenum_20th_2024	
+ramt:0203	四个自信	confident in the path, theory, system, and culture of socialism with Chinese characteristics	уверенность в пути, теории, строе и культуре социализма с китайской спецификой	verbatim_source_form	third_plenum_20th_2024:consciousness_confidence_upholds	third_plenum_20th_2024	
+ramt:0204	坚持党对一切工作的领导	Ensuring Party leadership over all work	Твердо стоять на позиции партийного руководства во всей работе	verbatim_source_form	r19_overalllead	report_19th_2017	
+ramt:0205	在思想上政治上行动上同党中央保持高度一致	closely follow the Central Committee in terms of our thinking, political orientation, and actions	сохранять наивысшую степень идеологического, политического и практического единства с ЦК партии	verbatim_source_form	r19_alignment	report_19th_2017	
+ramt:0206	把党的领导贯彻落实到依法治国全过程和各方面	exercise Party leadership at every point in the process and over every dimension of law-based governance	обеспечить руководство КПК во всем процессе и во всех аспектах управления государством на основе закона	verbatim_source_form	r19_rulelawlead	report_19th_2017	
+ramt:0207	坚持人与自然和谐共生	Ensuring harmony between human and nature	Обеспечивать гармоничную синергию человека и природы	verbatim_source_form	r19_harmonynature	report_19th_2017	
+ramt:0210	创新是引领发展的第一动力	Innovation is the primary driving force behind development	Инновации являются наипервейшей движущей силой, ведущей за собой все развитие	verbatim_source_form	r19_primarydriver	report_19th_2017	
+ramt:0213	坚持农业农村优先发展	prioritize the development of agriculture and rural areas	Неизменно обеспечивая приоритетное развитие сельского хозяйства и села	verbatim_source_form	review4_353432efd7034288	report_19th_2017	
+ramt:0214	京津冀协同发展	coordinated development of the Beijing-Tianjin-Hebei region	согласованное развитие региона Пекин‐Тяньцзинь‐Хэбэй	verbatim_source_form	r19_beijing	report_19th_2017	
+ramt:0215	守住不发生系统性金融风险的底线	forestall systemic financial risks	удерживать нижнюю планку недопущения системных финансовых рисков	verbatim_source_form	r19_systemicrisk	report_19th_2017	
+ramt:0216	遵循共商共建共享原则	follow the principle of achieving shared growth through discussion and collaboration	"руководствуясь принципом ""совместное консультирование, совместное строительство и совместное использование"""	verbatim_source_form	r19_jointprinciple	report_19th_2017	
+ramt:0217	坚持党的领导、人民当家作主、依法治国有机统一	Commitment to the organic unity of Party leadership, the running of the country by the people, and law-based governance	Обеспечение органического единства партийного руководства, положения народа как хозяина страны и верховенства закона в государственном управлении	verbatim_source_form	r19_organic	report_19th_2017	
+ramt:0218	推进协商民主广泛多层制度化发展	advance extensive, multilevel, and institutionalized development of consultative democracy	стимулирует широкомасштабное, многоуровневое и институциональное развитие консультативной демократии	verbatim_source_form	review4_4714af73d61f17c8	party_constitution_2022	
+ramt:0219	铸牢中华民族共同体意识	create a strong sense of community for the Chinese nation	укреплять сознание общности китайской нации	verbatim_source_form	r19_ethniccommunity	report_19th_2017	
+ramt:0220	推进绿色发展	Promoting green development	Стимулировать зеленое развитие	verbatim_source_form	r19_green	report_19th_2017	
+ramt:0221	打赢蓝天保卫战	make our skies blue again	"одержать победу в борьбе за ""синеву неба"""	verbatim_source_form	r19_bluesky	report_19th_2017	
+ramt:0222	把人民军队全面建成世界一流军队	fully transform the people's armed forces into world-class forces	полностью превратить народную армию Китая в вооруженные силы передового мирового уровня	editorial_normalized_or_template	review4_dae0d87098b35ccc	report_19th_2017	
+ramt:0223	军民融合	military-civilian integration	военно‐гражданской интеграции	verbatim_source_form	r19_militaryintegration	report_19th_2017	
+ramt:0224	让军人成为全社会尊崇的职业	make military service an occupation that enjoys public respect	превратить профессию военнослужащих в профессию, пользующуюся уважением и почетом в обществе	verbatim_source_form	r19_respectedoccupation	report_19th_2017	
+ramt:0225	港人治港	the people of Hong Kong governing Hong Kong	управление Сянганом самими сянганцами	verbatim_source_form	r19_hkmacao	report_19th_2017	
+ramt:0226	澳人治澳	the people of Macao governing Macao	управление Аомэнем самими аомэньцами	verbatim_source_form	r19_hkmacao	report_19th_2017	
+ramt:0227	高度自治	a high degree of autonomy	высокую степень автономии	verbatim_source_form	r19_autonomyhk	report_19th_2017	
+ramt:0228	支持香港、澳门融入国家发展大局	support Hong Kong and Macao in integrating their own development into the overall development of the country	поощрять Сянган и Аомэнь к интеграции в общую схему развития страны	verbatim_source_form	review4_73643e04f6a9470f	report_19th_2017	
+ramt:0229	粤港澳大湾区建设	development of the Guangdong-Hong Kong-Macao Greater Bay Area	"строительство ""Большого залива"" Гуандун‐Сянган‐ Аомэнь"	verbatim_source_form	review4_7329fb4616564db8	report_19th_2017	
+ramt:0231	坚持党管人才原则	follow the principle of the Party exercising leadership over personnel	"придерживаться принципа ""партия ведает людскими ресурсами"""	verbatim_source_form	r19_talent	report_19th_2017	Use only for talent work under the principle of Party leadership, not as a general name for an organization's personnel management.
+ramt:0232	聚天下英才而用之	bring together the brightest minds from all over	привлекать для работы в Китае лучшие умы со всего мира	verbatim_source_form	review2_global_talent	party_constitution_2022	
+ramt:0233	发挥先锋模范作用	play an exemplary role	выявление своей роли авангарда и образца	verbatim_source_form	review4_4e81cd9e388341a8	report_19th_2017	
+ramt:0234	保持党同人民群众的血肉联系	maintain the Party's close ties with the people	поддерживать кровные связи партии с народными массами	editorial_normalized_or_template	r19_partyties	report_19th_2017	
+ramt:0235	坚持惩前毖后、治病救人	in keeping with the principle of learning from mistakes to prevent recurrence and treating the illness to save the patient	"следовать принципу ""извлечь уроки из ошибок прошлого в назидание на будущее, лечить, чтобы спасти больного"""	verbatim_source_form	r19_treatillness	report_19th_2017	
+ramt:0236	跳出历史周期率	avoid history's cycle of rise and fall	преодолеть историческую цикличность	verbatim_source_form	r19_cycle	report_19th_2017	
+ramt:0237	坚持无禁区、全覆盖、零容忍	continue to see that there are no no-go zones, no ground is left unturned, and no tolerance is shown for corruption	"Твердо придерживаясь принципа ""в борьбе с коррупцией не должно быть запретных зон, необходим полный охват и нулевая толерантность"""	verbatim_source_form	r19_zerotolerance	report_19th_2017	
+ramt:0238	把权力关进制度的笼子	exercise power in an institutional cage	заключить власть в «клетку» порядка	editorial_normalized_or_template	review4_b8a3f132feaeb89b	report_19th_2017	
+ramt:0239	以钉钉子精神	with relentless persistence	в духе «забивания гвоздей»	verbatim_source_form	t3_nail	third_plenum_20th_2024	
+ramt:0240	团结一切可以团结的力量	unite all the forces that can be united	сплачивать все силы, которые можно сплотить	verbatim_source_form	r19_allforces	report_19th_2017	
+ramt:0242	推动…迈出坚实步伐	make solid headway in promoting …	содействовать совершению уверенных шагов в области …	editorial_normalized_or_template	p4_solidsteps	fourth_plenum_20th_2025	
+ramt:0243	着力推动……统一	with a focus on the establishment of unified …	прилагать особые усилия для содействия унификации …	editorial_normalized_or_template	g24_focus_template	government_work_report_2024	Use only for policy expressions about unifying institutions or rules. The template slot must identify the object being unified.
+ramt:0244	为…夯实基础	lay a solid foundation for …	укреплять фундамент для …	editorial_normalized_or_template	p4_foundation	fourth_plenum_20th_2025	
+ramt:0245	坚持尽力而为、量力而行	Striving to do everything within our capacity	в соответствии с принципом «действовать с полной отдачей, но соразмерно своим возможностям»	verbatim_source_form	t3_capacity	third_plenum_20th_2024	
+ramt:0246	坚决破除阻碍…的卡点堵点	eliminate bottlenecks and obstacles hindering …	решительно устранять ограничения и препятствия, мешающие …	editorial_normalized_or_template	p4_bottlenecks	fourth_plenum_20th_2025	
+ramt:0247	为…提供有力保障	provide a strong guarantee for …	обеспечивать надежные гарантии для …	editorial_normalized_or_template	p3_guarantee	third_plenum_20th_2024	
+ramt:0248	激发和增强社会活力	tap into and boost the vitality of our society	пробуждать и усиливать жизнеспособность общества	verbatim_source_form	review4_58e30dcf0d9f6c40	third_plenum_20th_2024	
+ramt:0249	把发展经济的着力点放在……上	focus on … in developing the economy	перенести точку приложения усилий по экономическому развитию на …	editorial_normalized_or_template	r19_realeconomy	report_19th_2017	Use only when economic development places its focus on a specified object. The headword reorganizes the grammar; its source instance is documented in the evidence.
+ramt:0251	培育壮大新兴产业	foster emerging industries	культивировать и укреплять нарождающиеся отрасли	verbatim_source_form	p4_emerging	fourth_plenum_20th_2025	
+ramt:0253	缩小城乡差别	narrow the disparities between cities and the countryside	сокращать разрыв между городом и селом	editorial_normalized_or_template	review4_4c9707f6d19206d4	third_plenum_20th_2024	
+ramt:0254	塑造发展新动能新优势	create new growth drivers and strengths	создавать новые драйверы и новые преимущества в области развития	verbatim_source_form	third_plenum_20th_2024:supply	third_plenum_20th_2024	
+ramt:0255	立足于……的客观现实	capture the reality that …	основываться на объективной реальности, когда …	editorial_normalized_or_template	five_basedon	five_principles_2024	Use only where an idea is grounded in or reflects an objective reality. Fill the slot with the corresponding proposition about that reality.
+ramt:0257	推动…和…深度融合	promote further integration of … with …	содействовать углубленной интеграции … и …	editorial_normalized_or_template	r19_aiintegration	report_19th_2017	
+ramt:0258	实现…和…良性互动	see that … and … reinforce each other	реализовывать позитивное взаимодействие между … и …	editorial_normalized_or_template	r19_reinforcement	report_19th_2017	Use only for interaction that mutually promotes or reinforces the participants. Adapt the predicate structure to the new sentence; this is not a general equivalent for any interaction.
+ramt:0259	坚持以开放促改革	continue to promote reform through opening up	продолжать стимулировать реформы за счет расширения открытости	verbatim_source_form	third_plenum_20th_2024:opening	third_plenum_20th_2024	
+ramt:0260	着力稳就业、稳企业、稳市场、稳预期	work to stabilize employment, enterprise operations, markets, and expectations	сосредоточивать усилия на стабилизации занятости, предприятий, рынка и ожиданий	verbatim_source_form	p4_stabilization	fourth_plenum_20th_2025	
+ramt:0261	提高社会治理社会化、法治化、智能化、专业化水平	strengthen public participation and rule of law in social governance, and make such governance smarter and more specialized	повышать уровень обобществления, юридизации, интеллектуализации и специализации социального управления	verbatim_source_form	r19_sociallevel	report_19th_2017	
+ramt:0262	因地制宜发展…	develop … in light of local conditions	исходя из местных условий развивать …	editorial_normalized_or_template	p3_localconditions	third_plenum_20th_2024	
+ramt:0263	坚持人民至上	putting the people first	неизменно ставить народ превыше всего	verbatim_source_form	p4_peoplefirst	fourth_plenum_20th_2025	
+ramt:0264	加强舆论引导	improve public opinion guidance	усиливать формирование направленности общественного мнения	verbatim_source_form	third_plenum_20th_2024:public_opinion	third_plenum_20th_2024	
+ramt:0265	引领全球治理	play a leading role in global governance	играть направляющую роль в глобальном управлении	verbatim_source_form	third_plenum_20th_2024:globalgovernance	third_plenum_20th_2024	
+ramt:0266	加快发展文化产业	accelerate the development of cultural industries	форсировать развитие культурной индустрии	verbatim_source_form	p4_culturalindustries	fourth_plenum_20th_2025	
+ramt:0267	扎实推进文化强国建设	Tangible steps should be taken to build China into a country with a strong culture	основательно продвигать вперед строительство культурной державы	verbatim_source_form	p4_culturalpower	fourth_plenum_20th_2025	
+ramt:0268	巩固拓展主题教育成果	consolidate and expand on what we have achieved in theoretical study initiatives	закреплять и расширять результаты тематических воспитательных мероприятий	verbatim_source_form	third_plenum_20th_2024:education	third_plenum_20th_2024	Use only for the Communist Party of China's internal thematic educational campaigns, not ordinary theme-based classroom teaching.
+ramt:0269	深化党纪学习教育	advance the campaign to increase awareness of Party discipline	активно развертывать воспитательные мероприятия, посвященные изучению партийной дисциплины	verbatim_source_form	third_plenum_20th_2024:education	third_plenum_20th_2024	Use only for the Communist Party of China's internal Party-discipline education, not general publicity about discipline or school discipline.
+ramt:0272	把…摆在更加突出位置	give more prominence to …	отводить более значимое место …	editorial_normalized_or_template	p3_prominence	third_plenum_20th_2024	
+ramt:0273	坚定奉行…政策	remain firm in pursuing … policy	неизменно проводить … политику	editorial_normalized_or_template	r19_independentpeace	report_19th_2017	
+ramt:0274	践行…价值观	observe … values	претворять в жизнь … ценности	editorial_normalized_or_template	review4_beb15801ec803980	report_19th_2017	
+ramt:0275	落实…倡议	pursue the … Initiative	реализовывать инициативу по …	editorial_normalized_or_template	review4_c23ed24ecdb6cceb	third_plenum_20th_2024	
+ramt:0276	深化…机制改革	deepen institutional reforms related to …	углублять реформу механизмов …	editorial_normalized_or_template	review4_6b6f8aa0dd25f01e	third_plenum_20th_2024	
+ramt:0277	高质量共建“一带一路”	high-quality cooperation under the Belt and Road Initiative	высококачественной совместной реализации инициативы «Пояс и путь»	verbatim_source_form	third_plenum_20th_2024:beltroad	third_plenum_20th_2024	
+ramt:0278	新型城镇化	new urbanization	урбанизации нового типа	verbatim_source_form	review4_c9342578e0b89f0e	third_plenum_20th_2024	
+ramt:0279	营商环境	business environment	делового климата	verbatim_source_form	g22_businessenv	government_work_report_2022	
+ramt:0280	民营经济	private sector	негосударственного сектора экономики	verbatim_source_form	g22_private	government_work_report_2022	
+ramt:0281	“六稳”、“六保”工作	stability on six key fronts and security in six key areas	работа по стабилизации шести сфер и меры обеспечения по шести направлениям	editorial_normalized_or_template	g22_sixfronts	government_work_report_2022	
+ramt:0282	完整准确全面贯彻新发展理念	fully and faithfully applying the new development philosophy on all fronts	полностью, четко и всесторонне реализовывало новую концепцию развития	verbatim_source_form	p4_newphilosophy	fourth_plenum_20th_2025	
+ramt:0283	产业链韧性	industrial-chain resilience	стрессоустойчивость производственных цепочек	editorial_normalized_or_template	g22_resilience	government_work_report_2022	
+ramt:0284	关键核心技术	core technologies in key fields	основных ключевых технологий	verbatim_source_form	p4_coretechnologies	fourth_plenum_20th_2025	
+ramt:0285	第一个百年奋斗目标	first centenary goal	цель, намеченную к столетнему юбилею КПК	verbatim_source_form	r19_centennial	report_19th_2017	
+ramt:0286	扫黑除恶斗争	crack down on organized crime and root out local criminal gangs	ликвидацию криминальных структур	verbatim_source_form	g22_organizedcrime	government_work_report_2022	
+ramt:0287	需求收缩、供给冲击、预期转弱三重压力	triple pressures of shrinking demand, disrupted supply and weakening expectations	тройным давлением – давлением со стороны сокращения спроса, шока предложения и ослабления ожиданий	verbatim_source_form	review4_74781eede1b0e972	government_work_report_2022	
+ramt:0288	统筹疫情防控和经济社会发展	respond to Covid-19 and pursue economic and social development in a well-coordinated way	координировать работу по профилактике и контролю эпидемии и социально-экономическому развитию	verbatim_source_form	g22_coviddevelopment	government_work_report_2022	
+ramt:0289	保持经济运行在合理区间	keep major economic indicators within an appropriate range	поддерживать функционирование экономики в рациональном диапазоне	verbatim_source_form	g22_appropriaterange	government_work_report_2022	
+ramt:0290	弘扬伟大建党精神	carry forward the great founding spirit of the Party	развивать великий дух основания КПК	verbatim_source_form	g22_founding	government_work_report_2022	
+ramt:0291	防范化解重大风险	forestall and defuse major risks	предотвращению и устранению серьезнейших рисков	verbatim_source_form	r19_risks	report_19th_2017	
+ramt:0292	减负纾困	easing the burdens and difficulties of market entities	снижение нагрузки предприятий и оказание им поддержки в преодолении трудностей	verbatim_source_form	g22_relief	government_work_report_2022	Use only for economic policies supporting businesses, reducing operating burdens and easing business difficulties, not ordinary personal burdens.
+ramt:0294	市场在资源配置中起决定性作用	market plays the decisive role in resource allocation	решающую роль рынка в распределении ресурсов	verbatim_source_form	r19_market	report_19th_2017	
+ramt:0295	“专精特新”企业	specialized and sophisticated enterprises that produce new and unique products	предприятий, отличающихся специализацией производства, детализацией управления, уникальностью продукции и инновационной активностью	verbatim_source_form	government_work_report_2022:g22_specialized	government_work_report_2022	
+ramt:0296	数字中国	Digital China	цифрового Китая	verbatim_source_form	review4_952fae1c36dfafc8	government_work_report_2022	
+ramt:0297	长江经济带发展	development of the Yangtze Economic Belt	развитие экономического пояса вдоль Янцзы	verbatim_source_form	r19_yangtze	report_19th_2017	
+ramt:0298	以人为核心的新型城镇化	a new, people-centered type of urbanization	урбанизацию нового типа, в которой центральное место занимает человек	verbatim_source_form	g22_urbanization	government_work_report_2022	
+ramt:0299	先立后破	establishing the new before abolishing the old	сначала вводить новое, а затем ломать старое	verbatim_source_form	review4_5f109f297a7b5e89	government_work_report_2024	
+ramt:0300	绿色低碳发展	green and low-carbon development	зеленого и низкоуглеродного развития	verbatim_source_form	third_plenum_20th_2024:green	third_plenum_20th_2024	
+ramt:0301	房子是用来住的、不是用来炒的	housing is for living in, not for speculation	жилье предназначено для проживания, а не для спекуляции	verbatim_source_form	review4_4796d2a2a6da35d0	report_19th_2017	
+ramt:0302	外资准入负面清单	negative list for foreign investment	негативного списка, регламентирующего доступ иностранных инвестиций на китайский рынок	verbatim_source_form	g22_foreignlist	government_work_report_2022	
+ramt:0303	国民待遇	national treatment	национальный режим	verbatim_source_form	government_work_report_2022:g22_nationaltreatment	government_work_report_2022	
+ramt:0304	跨境电商	cross-border e-commerce	трансграничной электронной коммерции	verbatim_source_form	government_work_report_2022:g22_ecommerce	government_work_report_2022	
+ramt:0305	不发生规模性返贫	people do not return to impoverishment in large numbers	предотвращать масштабное возвращение к бедности	verbatim_source_form	g22_noreturnpoverty	government_work_report_2022	
+ramt:0306	稳地价、稳房价、稳预期	keep land costs, housing prices and market expectations stable	стабилизировать цены на земельные участки и недвижимость, стабилизировать также рыночные ожидания	verbatim_source_form	g22_housingstability	government_work_report_2022	
+ramt:0307	形式主义、官僚主义	pointless formalities and bureaucratism	формализма и бюрократизма	verbatim_source_form	third_plenum_20th_2024:formalities	third_plenum_20th_2024	
+ramt:0308	区域全面经济伙伴关系协定	Regional Comprehensive Economic Partnership (RCEP)	соглашению о Всестороннем региональном экономическом партнерстве	verbatim_source_form	g22_rcep	government_work_report_2022	
+ramt:0309	健康中国行动	Healthy China initiative	программы «Здоровый Китай»	verbatim_source_form	g22_healthychina	government_work_report_2022	
+ramt:0311	爱国者治港	Hong Kong should be governed by patriots	Сянганом управляют патриоты	editorial_normalized_or_template	g22_patriots	government_work_report_2022	
+ramt:0312	中央对特别行政区全面管治权	the central government's overall jurisdiction over the two special administrative regions	полную юрисдикцию Центра над особыми административными районами	editorial_normalized_or_template	g22_patriots	government_work_report_2022	
+ramt:0313	新时代党解决台湾问题的总体方略	the Party’s overall policy for resolving the Taiwan question in the new era	общую стратегию партии для решения тайваньского вопроса в новую эпоху	verbatim_source_form	g22_taiwanpolicy	government_work_report_2022	
+ramt:0314	新型国际关系	a new form of international relations	нового типа международных отношений	verbatim_source_form	r19_newrelations	report_19th_2017	
+ramt:0315	全球发展倡议	Global Development Initiative	инициативы по глобальному развитию	verbatim_source_form	review4_cbc8407f5604a2b6	third_plenum_20th_2024	
+ramt:0316	全面建设社会主义现代化国家	building China into a modern socialist country in all respects	всестороннего строительства модернизированного социалистического государства	verbatim_source_form	third_plenum_20th_2024:quality	third_plenum_20th_2024	
+ramt:0317	稳增长稳就业稳物价	ensuring stable growth, employment, and prices	поддержании стабильности роста, занятости и товарных цен	verbatim_source_form	g23_three_stabilities	government_work_report_2023	
+ramt:0319	兜住兜牢民生底线	meet basic living needs	обеспечение базовых социальных гарантий	verbatim_source_form	review2_basic_living_floor:v3	government_work_report_2022	
+ramt:0321	增强“四个意识”、坚定“四个自信”、做到“两个维护”	be more conscious of the need to maintain political integrity, think in big-picture terms, follow the leadership core, and keep in alignment with the central Party leadership; stay confident in the path, theory, system, and culture of socialism with Chinese characteristics; and uphold Comrade Xi Jinping's core position on the Party Central Committee and in the Party as a whole and uphold the Central Committee's authority and its centralized, unified leadership	упрочивать политическое сознание, сознание интересов целого, сознание ядра и сознание равнения, укреплять свою уверенность в пути, теории, строе и культуре социализма с китайской спецификой, решительно отстаивать статус генерального секретаря Си Цзиньпина как руководящего ядра ЦК КПК и партии в целом, неукоснительно защищать авторитет ЦК КПК и поддерживать его единое централизованное руководство	verbatim_source_form	t3_political	third_plenum_20th_2024	
+ramt:0322	数字经济	digital economy	цифровой экономики	verbatim_source_form	third_plenum_20th_2024:integration	third_plenum_20th_2024	
+ramt:0323	共建“一带一路”	cooperation under the Belt and Road Initiative	совместной реализации инициативы «Пояс и путь»	verbatim_source_form	v1_beltroad	third_plenum_20th_2024	
+ramt:0324	简政放权、放管结合、优化服务	streamline government administration, delegate power, improve regulation, and upgrade services	упрощению административных процедур, по делегированию полномочий нижестоящим инстанциям при последующем надлежащем контроле и по оптимизации предоставления госуслуг	verbatim_source_form	review4_a49de905ecf1325c	government_work_report_2023	
+ramt:0325	人民至上、生命至上	placed the people and their lives above all else	народ превыше всего, жизнь превыше всего	verbatim_source_form	g23_lives	government_work_report_2023	
+ramt:0326	不搞“大水漫灌”	refraining from adopting a deluge of strong stimulus policies	воздерживаясь от всякого рода резких стимулирующих мер, которые подобны «поливу затоплением»	verbatim_source_form	g23_no_deluge	government_work_report_2023	
+ramt:0328	放水养鱼	nurtured business growth	наполняли водой пруд перед тем, как пустить туда рыбу	verbatim_source_form	g23_fish	government_work_report_2023	Use only as an economic-policy metaphor for tax and fee reductions supporting business growth and the tax base, not literal pond aquaculture.
+ramt:0329	就业优先政策	employment-first policy	политику приоритетного обеспечения занятости	verbatim_source_form	third_plenum_20th_2024:welfare	third_plenum_20th_2024	
+ramt:0332	市场准入负面清单	a negative list for market access	"""негативного списка"", регламентирующего доступ на рынок"	verbatim_source_form	r19_negativelist	report_19th_2017	
+ramt:0333	平台经济	platform economy	платформенной экономики	verbatim_source_form	g23_platform	government_work_report_2023	
+ramt:0336	因城施策	adopt city-specific measures	в соответствии с реальными условиями разных городов предпринимать меры	verbatim_source_form	g22_housingstability	government_work_report_2022	
+ramt:0337	海南自由贸易港	Hainan Free Trade Port	Хайнаньского порта свободной торговли	verbatim_source_form	government_work_report_2022:g22_hainan	government_work_report_2022	
+ramt:0338	多边贸易体制	multilateral trade regimes	многостороннюю торговую систему	verbatim_source_form	r19_multilateraltrade	report_19th_2017	
+ramt:0339	四风	the practice of formalities for formalities' sake, bureaucratism, hedonism, and extravagance	четыре вредных поветрия	verbatim_source_form	r19_eightpoint	report_19th_2017	
+ramt:0340	中央八项规定	central Party leadership's eight-point decision on improving Party and government conduct	восьми установок ЦК КПК	verbatim_source_form	r19_eightpoint	report_19th_2017	
+ramt:0342	不平衡不充分的发展	unbalanced and inadequate development	неравномерностью и неполнотой развития	verbatim_source_form	r19_contradiction	report_19th_2017	
+ramt:0343	由乱到治走向由治及兴	has restored order and is set to thrive	от смуты к полному порядку и его выходу на новый этап развития – от порядка к расцвету	verbatim_source_form	g23_hktransition	government_work_report_2023	
+ramt:0344	现代化产业体系	a modernized industrial system	современную производственную систему	verbatim_source_form	p4_industrialsystem	fourth_plenum_20th_2025	
+ramt:0345	新型举国体制	new system for mobilizing resources nationwide to make key technological breakthroughs	общенациональную мобилизационную систему нового типа	verbatim_source_form	third_plenum_20th_2024:innovation_system	third_plenum_20th_2024	Restrict this entry to the national organization of critical technological research and scientific innovation. Do not generalize it to every form of social mobilization.
+ramt:0346	亲清政商关系	cordial and clean relationship between government and business	близкие и прозрачные отношения между властью и бизнесом	verbatim_source_form	g22_private	government_work_report_2022	
+ramt:0347	大食物观	all-encompassing approach to food	всеобъемлющую концепцию о продуктах питания	verbatim_source_form	review4_50021f3de7c28377	government_work_report_2023	
+ramt:0348	地方政府债务风险	local government debt risks	рисков, связанных с долговыми обязательствами местных правительств	verbatim_source_form	p4_basicpriorities	fourth_plenum_20th_2025	
+ramt:0349	练兵备战	military training and war preparedness	военное обучение и боевая подготовка	verbatim_source_form	r19_military	report_19th_2017	
+ramt:0350	人民群众急难愁盼问题	the pressing difficulties and problems that concern the people most	неотложные и затруднительные вопросы, которые больше всего беспокоят народ, и решения которых он с нетерпением ждет	verbatim_source_form	p4_pressingneeds	fourth_plenum_20th_2025	
+ramt:0351	恢复和扩大消费	recovery and expansion of consumption	восстановление и расширение потребления	verbatim_source_form	review4_78d1f6a6bbf75449	government_work_report_2023	
+ramt:0352	中小微企业	micro, small, and medium enterprises	средних, малых и микропредприятий	verbatim_source_form	review3_msme_financing	government_work_report_2024	
+ramt:0354	把……同……有机结合起来	integrate … with …	органично сочетать … с …	editorial_normalized_or_template	g24_integrate	government_work_report_2024	
+ramt:0355	新时代军事战略方针	military strategy for the new era	военно-стратегический курс новой эпохи	verbatim_source_form	review4_c1eaf0e161713488	fourth_plenum_20th_2025	
+ramt:0356	实现建军一百年奋斗目标	realizing the centenary goal of the People's Liberation Army	реализации намеченной к 100-летнему юбилею НОАК цели	verbatim_source_form	review4_68b5d36320d5c002	third_plenum_20th_2024	
+ramt:0357	爱国者治澳	Macao should be governed by patriots	Аомэнем управляют патриоты	editorial_normalized_or_template	g22_patriots	government_work_report_2022	
+ramt:0358	坚定反“独”促统	take resolute steps to oppose “Taiwan independence” and promote reunification	вести решительную борьбу против «независимости Тайваня» и содействовать воссоединению Родины	verbatim_source_form	g23_reunification	government_work_report_2023	
+ramt:0359	全球安全倡议	Global Security Initiative	Инициатива по глобальной безопасности	editorial_normalized_or_template	review4_c23ed24ecdb6cceb	third_plenum_20th_2024	
+ramt:0360	全人类共同价值	the shared values of humanity	общие ценности человечества	verbatim_source_form	review4_a1330c64871dd50e	government_work_report_2024	
+ramt:0361	富强民主文明和谐美丽的社会主义现代化强国	a great modern socialist country that is prosperous, strong, democratic, culturally advanced, harmonious, and beautiful	модернизированную социалистическую державу, богатую, могущественную, демократическую, цивилизованную, гармоничную и прекрасную	verbatim_source_form	r19_basiccourse	report_19th_2017	
+ramt:0362	经济波浪式发展、曲折式前进	economy grew in a wave-like fashion amid twists and turns	экономика развивалась волнообразно и продвигалась вперед зигзагообразно	verbatim_source_form	g24_waves	government_work_report_2024	
+ramt:0363	战略性新兴产业	strategic emerging industries	нарождающихся отраслей стратегического значения	verbatim_source_form	government_work_report_2022:g22_emerging	government_work_report_2022	
+ramt:0365	逆周期调节	counter-cyclical adjustments	антициклическому регулированию	verbatim_source_form	g22_sixfronts	government_work_report_2022	
+ramt:0367	法治政府建设	building a rule of law government	строительство правового правительства	verbatim_source_form	g22_lawgov	government_work_report_2022	
+ramt:0368	经济回升向好	economic recovery and growth	восстановлению и улучшению экономики	verbatim_source_form	p4_stabilization	fourth_plenum_20th_2025	
+ramt:0369	以进促稳	promoting stability through progress	содействие стабильности за счет продвижения вперед	verbatim_source_form	review4_5f109f297a7b5e89	government_work_report_2024	
+ramt:0370	基层“三保”	the three priorities including people's basic wellbeing, payment of salaries, and normal government functioning at the primary level	правительства низового уровня могли обеспечить базовый уровень народного благосостояния, выплату заработной платы и нормальное функционирование подчиненных им бюджетных организаций	verbatim_source_form	p4_basicpriorities	fourth_plenum_20th_2025	
+ramt:0371	兜牢基层“三保”底线	guarantee the three priorities including people's basic wellbeing, payment of salaries, and normal government functioning at the primary level	создать надежные гарантии для того, чтобы правительства низового уровня могли обеспечить базовый уровень народного благосостояния, выплату заработной платы и нормальное функционирование подчиненных им бюджетных организаций	verbatim_source_form	p4_basicpriorities	fourth_plenum_20th_2025	
+ramt:0374	增强宏观政策取向一致性	enhance the consistency of macro policy orientation	повышать согласованность направлений макроэкономической политики	verbatim_source_form	third_plenum_20th_2024:macro	third_plenum_20th_2024	
+ramt:0375	产业链供应链韧性和竞争力	resilience and competitiveness of industrial and supply chains	стрессоустойчивость и конкурентоспособность производственных цепочек и цепочек поставок	verbatim_source_form	government_work_report_2024:g24_supplychain	government_work_report_2024	
+ramt:0376	低空经济	low-altitude economy	экономика малых высот	verbatim_source_form	government_work_report_2024:g24_newgrowth	government_work_report_2024	
+ramt:0377	新增长引擎	new growth engines	новые драйверы экономического роста	verbatim_source_form	government_work_report_2024:g24_newgrowth	government_work_report_2024	
+ramt:0378	科教兴国战略	strategy of invigorating China through science and education	стратегию подъема страны силами науки и образования	verbatim_source_form	third_plenum_20th_2024:strategies	third_plenum_20th_2024	
+ramt:0379	“人工智能+”行动	AI Plus initiative	план действий «Искусственный интеллект плюс»	verbatim_source_form	review4_7433b265318fd1c2	government_work_report_2024	
+ramt:0380	知识产权保护	Intellectual property right protection	защите прав интеллектуальной собственности	verbatim_source_form	g22_ip	government_work_report_2022	
+ramt:0381	科学家精神	spirit of our nation’s scientists	дух научных деятелей	verbatim_source_form	g22_scientists	government_work_report_2022	Use only for the ethos of scientists in China's science and talent policy. Preserve the source's Chinese-scientist scope, not an asserted shared property of all scientists worldwide.
+ramt:0382	强化消费者权益保护	better protect the rights and interests of consumers	усиливать защиту прав и интересов потребителей	verbatim_source_form	g22_consumerrights	government_work_report_2022	
+ramt:0383	市场化、法治化、国际化一流营商环境	world-class business environment that is market-oriented, law-based, and internationalized	первоклассной интернационализированной бизнес-среды, обеспечивающей соблюдение рыночных принципов и верховенство закона	verbatim_source_form	g24_environment	government_work_report_2024	
+ramt:0384	建设农业强国	building up China's strength in agriculture	превращать Китай в сельскохозяйственную державу	verbatim_source_form	p4_agriculture	fourth_plenum_20th_2025	
+ramt:0386	巩固拓展脱贫攻坚成果	consolidate and build upon our achievements in poverty alleviation	закреплять и расширять результаты интенсивной ликвидации бедности	verbatim_source_form	third_plenum_20th_2024:poverty	third_plenum_20th_2024	
+ramt:0387	主体功能区战略	functional zoning strategy	стратегии развития зон с теми или иными основополагающими функциями	verbatim_source_form	p4_zoning	fourth_plenum_20th_2025	
+ramt:0388	山水林田湖草沙一体化保护和系统治理	the conservation and improvement of mountains, waters, forests, farmlands, grasslands, and deserts in a holistic and systematic way	системного подхода к охране и улучшению горных районов, речной и озерной среды, лесных территорий, пахотных земель, степных покровов и песчаных почв как единого целого	verbatim_source_form	g23_ecosystems	government_work_report_2023	
+ramt:0390	积极应对人口老龄化国家战略	proactive national strategy in response to population aging	государственную стратегию активного реагирования на старение населения	verbatim_source_form	review4_95568a300b959286	government_work_report_2023	
+ramt:0391	社会主义核心价值观	core socialist values	основные ценности социализма	verbatim_source_form	review4_beb15801ec803980	report_19th_2017	
+ramt:0392	新时代“枫桥经验”	Fengqiao model for promoting community-level governance in the new era	опыт «поселка Фэнцяо» в новую эпоху	verbatim_source_form	g24_fengqiao	government_work_report_2024	
+ramt:0393	数字政府	a digital government	цифрового правительства	verbatim_source_form	g22_digitalgov	government_work_report_2022	
+ramt:0394	民族区域自治制度	system of regional ethnic autonomy	институт национальной районной автономии	verbatim_source_form	r19_autonomy	report_19th_2017	
+ramt:0395	平等有序的世界多极化	equal and orderly multipolar world	равноправный и упорядоченный многополярный мир	verbatim_source_form	review4_e995f13d856980a7	third_plenum_20th_2024	
+ramt:0396	普惠包容的经济全球化	universally beneficial and inclusive economic globalization	общедоступную и инклюзивную экономическую глобализацию	verbatim_source_form	review4_e995f13d856980a7	third_plenum_20th_2024	
+ramt:0397	军委主席负责制	system of ultimate responsibility resting with the chairman of the Central Military Commission	институт ответственности председателя Центрального Военного Совета	verbatim_source_form	review4_95fc2da48ec5c39e	fourth_plenum_20th_2025	
+ramt:0398	一体化的国家战略体系和能力	integrated national strategies and strategic capabilities	интегрированную государственную стратегическую систему с соответствующим потенциалом	verbatim_source_form	r19_strategiccapabilities	report_19th_2017	
+ramt:0399	“双拥”工作	mutual support between civilian sectors and the military	работу, связанную с оказанием местными правительствами поддержки армии и проявлением заботы о семьях военнослужащих, а также с оказанием армией поддержки органам власти и проявлением заботы о народе	verbatim_source_form	g24_mutualsupport	government_work_report_2024	
+ramt:0400	依法治港治澳	law-based governance in Hong Kong and Macao	управление Сянганом и Аомэнем в соответствии с законом	verbatim_source_form	g23_lawhkmacao	government_work_report_2023	
+ramt:0401	两岸融合发展	integrated cross-Strait development	интегрированному развитию двух берегов	verbatim_source_form	g24_crossstrait	government_work_report_2024	
+ramt:0402	祖国统一大业	cause of national reunification	великое дело воссоединения Родины	verbatim_source_form	p4_reunification	fourth_plenum_20th_2025	
+ramt:0404	政策沟通	policy connectivity	политическая координация	editorial_normalized_or_template	r19_connectivity	report_19th_2017	Use only for policy communication in Belt and Road connectivity, not unconditionally for every political coordination activity.
+ramt:0405	霸权霸道霸凌行径	hegemonic, high-handed, and bullying acts	деспотизма, гегемонии и буллинга	verbatim_source_form	g24_hegemony	government_work_report_2024	
+ramt:0406	以文明交流超越文明隔阂、文明互鉴超越文明冲突、文明共存超越文明优越	In handling relations among civilizations, let us replace estrangement with exchange, clashes with mutual learning, and superiority with coexistence	необходимо, чтобы совместное существование различных цивилизаций, их взаимные обмены и учеба перевесили чувство превосходства одной цивилизации над другой, их взаимное отчуждение и столкновение	verbatim_source_form	review4_b37921169325267b	report_19th_2017	
+ramt:0407	丝路基金	Silk Road Fund	фонд Шелкового пути	verbatim_source_form	r19_fund	report_19th_2017	
+ramt:0408	南南合作援助基金	South-South Cooperation Assistance Fund	Фонда содействия сотрудничеству Юг-Юг	verbatim_source_form	global_fund_upgrade	global_development_dialogue_2022	
+ramt:0409	全球发展和南南合作基金	Global Development and South-South Cooperation Fund	Фонда глобального развития и сотрудничества Юг-Юг	verbatim_source_form	global_fund_upgrade	global_development_dialogue_2022	
+ramt:0410	中国—联合国和平与发展基金	China-U.N. Peace and Development Fund	Фонда мира и развития Китай-ООН	verbatim_source_form	five_unfund	five_principles_2024	
+ramt:0411	和平之路、繁荣之路、开放之路、创新之路、文明之路	a road for peace, prosperity, openness, innovation and civilization	дорогой мира, процветания, открытости, инноваций и цивилизации	verbatim_source_form	review4_3c47338cdbc49088	bri_fifth_2018	
+ramt:0412	构建高质量伙伴关系	in pursuit of high-quality partnership	формированию высококачественных партнерских отношений	verbatim_source_form	global_partnership	global_development_dialogue_2022	
+ramt:0413	和平共处五项原则	Five Principles of Peaceful Coexistence	пяти принципов мирного сосуществования	verbatim_source_form	r19_newrelations	report_19th_2017	
+ramt:0414	联合国宪章宗旨和原则	purposes and principles of the U.N. Charter	Закрепленные в Уставе ООН основные цели и принципы	verbatim_source_form	five_charter	five_principles_2024	
+ramt:0415	共同、综合、合作、可持续的安全观	vision of common, comprehensive, cooperative and sustainable security	концепции общей, комплексной, совместной и устойчивой безопасности	verbatim_source_form	five_security	five_principles_2024	
+ramt:0418	反对干涉别国内政	oppose interference in the internal affairs of other countries	выступать против вмешательства во внутренние дела других стран	editorial_normalized_or_template	r19_independentpeace	report_19th_2017	Use for a position opposing interference. Preserve the negative stance and the object of interference.
+ramt:0419	核心利益和重大关切	core interests and major concerns	ключевые интересы и важные озабоченности	verbatim_source_form	five_coreinterests	five_principles_2024	
+ramt:0420	强权政治	power politics	политики силы	verbatim_source_form	review4_a06c52e20433a0e3	report_19th_2017	
+ramt:0421	南南合作	South-South cooperation	сотрудничества Юг-Юг	verbatim_source_form	review4_3c4357089e88c244	five_principles_2024	
+ramt:0422	不结盟运动	Non-Aligned Movement	Движения неприсоединения	verbatim_source_form	five_non_aligned	five_principles_2024	
+ramt:0423	共商共建共享的全球治理观	principle of achieving shared growth through discussion and collaboration in engaging in global governance	принципов совместного консультирования, совместного строительства и совместного использования в глобальном управлении	verbatim_source_form	r19_globalgovernance	report_19th_2017	
+ramt:0424	践行真正的多边主义	practice true multilateralism	Реализуя подлинную многосторонность	verbatim_source_form	five_practice_multi	five_principles_2024	
+ramt:0425	全球南方	Global South	Глобального Юга	verbatim_source_form	five_globalsouth	five_principles_2024	
+ramt:0426	走和平发展道路	stay on the path of peaceful development	идти по пути мирного развития	verbatim_source_form	r19_peacefulpath	report_19th_2017	
+ramt:0427	国强必霸	a country is bound to seek hegemony once it becomes powerful	когда страна становится могущественной, она обязательно стремится к гегемонии	verbatim_source_form	hegemony_conditional	theory_hegemony_2014	
+ramt:0429	全球伙伴关系	global partnerships	глобальные партнерские отношения	verbatim_source_form	r19_globalpartnerships	report_19th_2017	
+ramt:0430	亲诚惠容	amity, sincerity, mutual benefit, and inclusiveness	доброжелательность, искренность, взаимовыгодность и инклюзивность	verbatim_source_form	r19_neighbors	report_19th_2017	
+ramt:0431	重振全球发展伙伴关系	reinvigorate global partnerships for development	восстановлению глобального партнерства в целях развития	verbatim_source_form	five_revitalize	five_principles_2024	
+ramt:0432	良性互动	reinforce each other	позитивное взаимодействие	verbatim_source_form	r19_reinforcement	report_19th_2017	Use only for interaction that mutually promotes or reinforces the participants. Adapt the predicate structure to the new sentence; this is not a general equivalent for any interaction.
+ramt:0433	中国开放的大门不会关闭，只会越开越大	China will not close its door to the world; we will only become more and more open	Открытые двери Китая не закроются, они будут распахиваться все шире	verbatim_source_form	r19_opendoor	report_19th_2017	
+ramt:0434	文明多样性	diversity of civilizations	многообразие мировых цивилизаций	verbatim_source_form	review4_b37921169325267b	report_19th_2017	
+ramt:0436	站在新的历史起点上	reached a new historical starting point	стоит на новом историческом старте	verbatim_source_form	r19_startpoint	report_19th_2017	

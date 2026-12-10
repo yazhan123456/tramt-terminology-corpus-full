@@ -1,0 +1,244 @@
+[
+  {
+    "doc_id": "bri_fifth_2018",
+    "title_zh": "一带一路倡议提出五周年商务论坛视频致辞（新华社三语报道）",
+    "date": "2018-09-07",
+    "role": "terminology",
+    "editions": {
+      "zh": {
+        "sha256": "64774d7805eec1fc52885ece13299bdef791161c18af8f7a95a159d7bfdcc390",
+        "source_url": "https://www.xinhuanet.com/world/2018-09/07/c_1123396173.htm"
+      },
+      "en": {
+        "sha256": "2d5dd3833abf0a425f3ffaf836e502ac79db7d985435fcfd2e66e3651e62686d",
+        "source_url": "https://www.ecns.cn/news/politics/2018-09-07/detail-ifyxtvir0546774.shtml"
+      },
+      "ru": {
+        "sha256": "e31b8fc0019297ce2578c4dba3d16c65b6e6283993e1f90202cbfa6e86e58b60",
+        "source_url": "https://news.rambler.ru/other/40750982-si-tszinpin-otpravil-pozdravitelnoe-video-biznes-forumu-posvyaschennomu-5-letiyu-vydvizheniya-initsiativy-poyas-i-put-v-kazahstane/"
+      }
+    }
+  },
+  {
+    "doc_id": "five_principles_2024",
+    "title_zh": "和平共处五项原则发表70周年纪念大会讲话",
+    "date": "2024-06-28",
+    "role": "terminology",
+    "editions": {
+      "zh": {
+        "sha256": "ca8eff6bf671275a732484f74e79c9e527f10fed03e858ccd9e54be5e3e0f042",
+        "source_url": "https://www.mfa.gov.cn/ziliao_674904/zyjh_674906/202406/t20240628_11443295.shtml"
+      },
+      "en": {
+        "sha256": "a80bf05dca7cc967f377c35e995b0524b7b0c355dca108f8b28be1fd862d482e",
+        "source_url": "https://us.china-embassy.gov.cn/eng/zgyw/202406/t20240628_11443839.htm"
+      },
+      "ru": {
+        "sha256": "7ca85bf20069c69a0aa0461e2f8416c94aba5f71881642ea364803eb5280e952",
+        "source_url": "https://www.fmprc.gov.cn/rus/wjdt/zyjh/202406/t20240628_11443855.html"
+      }
+    }
+  },
+  {
+    "doc_id": "fourth_plenum_20th_2025",
+    "title_zh": "二十届四中全会公报",
+    "date": "2025-10-23",
+    "role": "terminology",
+    "bibliographic_url": "https://english.www.gov.cn/news/202510/23/content_WS68fa3825c6d00ca5f9a06fbe.html",
+    "editions": {
+      "zh": {
+        "sha256": "28c4d40bf41dc9b24a9aa5b4d54c5c32d5a5f2c4ef733ecd415995db820994bf"
+      },
+      "en": {
+        "sha256": "38e086544fa3675cfc71e596e2cf09a359071ce87587f7663a629311426bf997"
+      },
+      "ru": {
+        "sha256": "d77443020b48249ecd91a507655f1ce0ee0197420d4f480680de4d93d7baaa24"
+      }
+    }
+  },
+  {
+    "doc_id": "global_development_dialogue_2022",
+    "title_zh": "全球发展高层对话会讲话",
+    "date": "2022-06-24",
+    "role": "terminology",
+    "editions": {
+      "zh": {
+        "sha256": "d994f1b7655f1f98602dce23b65e6c4a6da9ccc596d256f232c02d7f6973c2d6",
+        "source_url": "https://www.mfa.gov.cn/web/ziliao_674904/zyjh_674906/202206/t20220624_10709711.shtml"
+      },
+      "en": {
+        "sha256": "f53f75ce703950580b3823d49768c023a17a1df1fcbd96dcbac993e83e5c6f85",
+        "source_url": "https://rw.china-embassy.gov.cn/eng/zgyw/202206/t20220624_10709758.htm"
+      },
+      "ru": {
+        "sha256": "5b449da138519c43f5fc31b69bf6af374672d797c3ac65f86fa7dd13852a6d4f",
+        "source_url": "https://www.mfa.gov.cn/rus/wjdt/zyjh/202206/t20220624_10709773.html"
+      }
+    }
+  },
+  {
+    "doc_id": "government_work_report_2022",
+    "title_zh": "政府工作报告2022",
+    "date": "2022-03-05",
+    "role": "terminology",
+    "bibliographic_url": "https://english.www.gov.cn/premier/news/202203/12/content_WS622c96d7c6d09c94e48a68ff.html",
+    "editions": {
+      "zh": {
+        "sha256": "dd9416f3d8e3441835724d3654f103c15321d09a8e93fb28d596a393bd9dbf90"
+      },
+      "en": {
+        "sha256": "b8ddebacbdd36ad0d1d091baf9cc1abd16b2f8b7c8f73611d0b9494d7d727dff"
+      },
+      "ru": {
+        "sha256": "8e8a24c467353c60b2e0b9260133b2fd901c4a0007b2a25396789e4a6ce368b9"
+      }
+    }
+  },
+  {
+    "doc_id": "government_work_report_2023",
+    "title_zh": "政府工作报告2023",
+    "date": "2023-03-05",
+    "role": "terminology",
+    "bibliographic_url": "https://english.www.gov.cn/news/%20topnews/202303/15/content_WS64110ba2c6d0f528699db479.html",
+    "editions": {
+      "zh": {
+        "sha256": "6142dafcf24327aeb5f2de310b349713867adfe736128024adda16c89ef9f737"
+      },
+      "en": {
+        "sha256": "977e1fdd72fc1ede548d4f64ad093196532b4f76ac8e510df0364a1ea597b236"
+      },
+      "ru": {
+        "sha256": "41af9b5c30f19ee04d84973eaf225659fffd8dd72f3b69a9ff2df9de4800f42f"
+      }
+    }
+  },
+  {
+    "doc_id": "government_work_report_2024",
+    "title_zh": "政府工作报告2024",
+    "date": "2024-03-05",
+    "role": "terminology",
+    "bibliographic_url": "https://english.www.gov.cn/news/202403/13/content_WS65f0dfccc6d0868f4e8e5079.html",
+    "editions": {
+      "zh": {
+        "sha256": "683dc372f1e24f00dd1b58a97db8706198f2621afc0f95017c03db2f117c6b0e"
+      },
+      "en": {
+        "sha256": "19d4e0d187b2451a7a7ab79e129aa786e25eb11eb0215edb8b5b211c39fb3d7f"
+      },
+      "ru": {
+        "sha256": "10b343210692c40ef88b6b5ba1fefd0ad4e51667d0ed3cb2da5cf0ac34c17e9e"
+      }
+    }
+  },
+  {
+    "doc_id": "government_work_report_2026",
+    "title_zh": "政府工作报告2026",
+    "date": "2026-03-05",
+    "role": "test",
+    "bibliographic_url": "https://english.www.gov.cn/news/202603/13/content_WS69b4b130c6d00ca5f9a09dfc.html",
+    "editions": {
+      "zh": {
+        "sha256": "98253afff9b37b6f850cdbd23260256861bf13044accbf9a400a77a34b2fcb8b"
+      },
+      "en": {
+        "sha256": "5d0c66d3fa78f18519cb2a068a91174dd81af3132b58a9b071bf16f68d969750"
+      },
+      "ru": {
+        "sha256": "b269c74fa413b7d38df23fb1a3d11bef89c7baf383e8d494f2cef45ac611b780"
+      }
+    }
+  },
+  {
+    "doc_id": "party_constitution_2022",
+    "title_zh": "中共党章",
+    "date": "2022-10-22",
+    "role": "terminology",
+    "bibliographic_url": "https://english.www.gov.cn/news/topnews/202210/26/content_WS635921cdc6d0a757729e1cd4.html",
+    "editions": {
+      "zh": {
+        "sha256": "e2ba01b8f346bb8f4e1dbbb07a14a871df35f1ab6559617b104a52888fe1ee66"
+      },
+      "en": {
+        "sha256": "0b5955dd928a27c0a43cf12236b270939132e2a0ea130d28048ec83653a3a035"
+      },
+      "ru": {
+        "sha256": "c1d749cdcdfb557009240e0bf0cf1d64050e4c430e9bac728cb3af8b71f35176"
+      }
+    }
+  },
+  {
+    "doc_id": "report_19th_2017",
+    "title_zh": "十九大报告",
+    "date": "2017-10-18",
+    "role": "terminology",
+    "bibliographic_url": "https://www.xinhuanet.com/english/special/2017-11/03/c_136725942.htm",
+    "editions": {
+      "zh": {
+        "sha256": "77b3d5ccfff58ba334d1fb29d3aebefa5094dec738a08631b840d3c49c5fb9de"
+      },
+      "en": {
+        "sha256": "3a9d233d240d5ae2dcba029789d9950c6a3367fcfa76485d8fd8e31e9706fa78"
+      },
+      "ru": {
+        "sha256": "7ebb3f5a08462a93996952a951d392b228f5b59b7e9ef5a2b9dbebac4ab0f9f2"
+      }
+    }
+  },
+  {
+    "doc_id": "report_20th_2022",
+    "title_zh": "二十大报告",
+    "date": "2022-10-16",
+    "role": "test",
+    "bibliographic_url": "https://english.www.gov.cn/news/topnews/202210/25/content_WS6357df20c6d0a757729e1bfc.html",
+    "editions": {
+      "zh": {
+        "sha256": "e734bda710fe539309e62d46fe039bbe19c3e8f22c37f0126107904a283e0101"
+      },
+      "en": {
+        "sha256": "7d85d636b8be32b13cca74ae4c1b0c7ad7dbb43a063a7063be28dad0beaf91f2"
+      },
+      "ru": {
+        "sha256": "0499e6bd372e46e0164cf7ba5af63aa64f3f01add61649b7230bdeb589a56664"
+      }
+    }
+  },
+  {
+    "doc_id": "theory_hegemony_2014",
+    "title_zh": "2014年友好大会讲话：原文与官方篇目节录",
+    "date": "2014-05-15",
+    "role": "terminology",
+    "editions": {
+      "zh": {
+        "sha256": "fbcb4d1c66b1e9b4bc609f61622ec53c0a03592247eeff24b59eabfc4466ee30",
+        "source_url": "https://www.theorychina.org.cn/c/2018-10-15/1515567.shtml"
+      },
+      "en": {
+        "sha256": "3b6bf64ef1edba89062bb5157bb9beb3df03c74ec69c6094fc93b7b0f80058c3",
+        "source_url": "https://en.chinadiplomacy.org.cn/2022-05/24/content_78233446.shtml"
+      },
+      "ru": {
+        "sha256": "234b6f785a524977a8be6e0cab578f63201b0dc290f70cbde39a7bf8c78429d5",
+        "source_url": "https://ru.theorychina.org.cn/c/2023-06-26/1471062.shtml"
+      }
+    }
+  },
+  {
+    "doc_id": "third_plenum_20th_2024",
+    "title_zh": "二十届三中全会公报",
+    "date": "2024-07-18",
+    "role": "terminology",
+    "bibliographic_url": "https://english.www.gov.cn/news/202407/18/content_WS669906cdc6d0868f4e8e93db.html",
+    "editions": {
+      "zh": {
+        "sha256": "a70125fc857dfda8057ae638ce5aec18df9f03247d8221d603788def82548809"
+      },
+      "en": {
+        "sha256": "4523a11dede67e99ea0641a136fd213d1311c4d80bd1bc9efd639018ef4c72be"
+      },
+      "ru": {
+        "sha256": "3ad46146b91bbe84036c3dab740acfc865bef518bf868139e3971cca696c2372"
+      }
+    }
+  }
+]
