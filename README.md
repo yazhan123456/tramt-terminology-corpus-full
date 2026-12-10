@@ -1,16 +1,32 @@
-# TRAMT 实验语料精简完整版
+# TRAMT · Aligned Terminology Examples and Translation Benchmark
 
-本目录用于本地研究。上传 GitHub 请使用独立的 `tramt-terminology-corpus` 目录，那里用出处、文本位置和校验值代替了长短例证与参考译文全文。
+This repository contains the texts used to study how terminology examples affect machine translation from Chinese into Russian and English. It pairs a dictionary of 395 entries with 291 sets of short and long trilingual examples. A separate benchmark contains 198 Chinese source segments and their English and Russian reference translations.
 
-| 文件 | 内容 | 用法 |
+[Browse the term table](data/terms.tsv) · [Download the full corpus](https://github.com/yazhan123456/tramt-terminology-corpus-full/archive/refs/heads/main.zip) · [View the project overview and reproducibility index](https://github.com/yazhan123456/tramt-terminology-corpus)
+
+## Exploring one entry
+
+The entry for *coordinated regional development strategy* (`ramt:0142`) links to the context record `third_plenum_20th_2024:regional`. Its short example shows how the term fits into a phrase about implementing a strategy.
+
+| Language | Short example as recorded |
+| --- | --- |
+| Chinese | 完善实施区域协调发展战略机制 |
+| English | improve mechanisms for implementing the coordinated regional development strategy |
+| Russian | совершенствовать механизмы реализации стратегии согласованного развития регионов |
+
+In Russian, *реализации стратегии* shows the grammatical form of “strategy” after “implementation.” The long example in the same record gives the surrounding passage. Both examples can be retrieved with the same context ID.
+
+## Data files
+
+| File | Contents | How to use it |
 | --- | --- | --- |
-| [terms.tsv](data/terms.tsv) | 395 条中文术语及对应的英语、俄语表达，保留原词形、条目类型和 20 条适用说明 | 可用 Excel 按制表符打开。按编号或中文术语检索。 |
-| [contexts.jsonl](data/contexts.jsonl) | 291 组完整长短例证，每组有中英俄三种文本 | 用术语表的 `context_id` 找到对应行，查看 `short` 或 `long`。同一段可以供多个词条使用。 |
-| [segments.jsonl](data/segments.jsonl) | 198 个测试源段及英俄参考译文 | 每行一个对齐单位，通过 `segment_id` 对接已有的模型输出或评分。 |
-| [sources.json](data/sources.json) | 11 份术语材料、2 份测试报告的标题、日期、来源记录和语言版本校验值 | 用 `doc_id` 检查出处。 |
+| [terms.tsv](data/terms.tsv) | Chinese, English and Russian term forms, entry types, context IDs and usage notes where available | Search by expression or stable term ID. Several entries can share an example. |
+| [contexts.jsonl](data/contexts.jsonl) | Short and long texts for each of the 291 contexts, in all three languages | Join to the term table using `context_id`. Each line is one JSON record with `short` and `long` fields keyed by `zh`, `en` and `ru`. |
+| [segments.jsonl](data/segments.jsonl) | 198 Chinese source segments with English and Russian reference translations | Use `segment_id` to identify the same source segment across experimental conditions. |
+| [sources.json](data/sources.json) | Titles, dates, available publication links and edition checksums for the 13 source documents | Follow `doc_id` from an entry or test segment to its source. |
 
-例如，在术语表查“区域协调发展战略”，可找到词条 `ramt:0142`。再在例证表中查 `third_plenum_20th_2024:regional`，即可并排查看三种语言的长短例证。
+## Experimental scope
 
-原实验登记的 198 个测试段含二十大报告 130 段、2026 年政府工作报告 68 段。原四模型五条件比较中，172 段进入 BLEU、chrF 和 TER 的共同样本，其中 158 段也进入 COMET 的共同样本。其余 26 段仍保留原文和参考译文。文件中的 `score_set` 只标记统计范围。
+Eleven documents supplied the terminology examples. Two other reports supplied the evaluation segments: the report to the 20th National Congress of the Communist Party of China (130 segments) and the 2026 Report on the Work of the Government (68 segments). In the four-model, five-condition comparison, 172 segments entered the common sample for BLEU, chrF and TER. Of those, 158 also entered the COMET comparison. The `score_set` field records this eligibility.
 
-术语表保留了原实验的词形。353 条标为原文形式，42 条标为整理后的形式或模板。俄语有些条目保留句中的屈折形式。整理工作核对了文本、出处和编号，没有重新评定所有译名的语言质量。
+The term table preserves the forms recorded in the study, including Russian inflection. It distinguishes 353 source-form entries from 42 editorially normalized entries or templates. Twenty entries carry an additional scope instruction. Source documents and published translations retain their respective rights.
