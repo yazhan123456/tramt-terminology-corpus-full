@@ -1,6 +1,6 @@
-# TRAMT · Aligned Terminology Examples and Translation Benchmark
+# TRAMT · 395 Chinese–English–Russian Terminology Entries
 
-This repository contains the texts used to study how terminology examples affect machine translation from Chinese into Russian and English. It pairs a dictionary of 395 entries with 291 sets of short and long trilingual examples. A separate benchmark contains 198 Chinese source segments and their English and Russian reference translations.
+This corpus contains **395 terminology entries** for translation from Chinese into English and Russian. Each entry has a unique term ID and links to one of **291 shared contexts**. Multiple entries can come from the same passage. Each context includes a short and a long example in all three languages. A separate benchmark provides 198 aligned source segments for translation evaluation.
 
 [Browse the term table](data/terms.tsv) · [Download the full corpus](https://github.com/yazhan123456/tramt-terminology-corpus-full/archive/refs/heads/main.zip)
 
@@ -30,3 +30,13 @@ In Russian, *реализации стратегии* shows the grammatical form
 Eleven documents supplied the terminology examples. Two other reports supplied the evaluation segments: the report to the 20th National Congress of the Communist Party of China (130 segments) and the 2026 Report on the Work of the Government (68 segments). In the four-model, five-condition comparison, 172 segments entered the common sample for BLEU, chrF and TER. Of those, 158 also entered the COMET comparison. The `score_set` field records this eligibility.
 
 The term table preserves the forms recorded in the study, including Russian inflection. It distinguishes 353 source-form entries from 42 editorially normalized entries or templates. Twenty entries carry an additional scope instruction. Source documents and published translations retain their respective rights.
+
+## Reproduce the aligned passages
+
+The [context spans](index/contexts.jsonl) and [segment spans](index/segments.jsonl) locate the passages in the original language editions. The [source register](data/sources.json) gives the SHA-256 digest of each edition. Place the 39 matching UTF-8 snapshots under `snapshots/<doc_id>/{zh,en,ru}.txt`, then run the following command from the repository root with Python 3.8 or later. Choose a fresh output directory.
+
+```sh
+python3 scripts/restore_texts.py snapshots ../tramt-restored
+```
+
+The script verifies the snapshots and reconstructs the files in `data/`, including the 291 context records and 198 benchmark segments. The [395-entry term table](data/terms.tsv) is ready to use without the snapshots.
