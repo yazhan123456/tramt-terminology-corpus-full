@@ -2,7 +2,7 @@
 
 This repository contains the texts used to study how terminology examples affect machine translation from Chinese into Russian and English. It pairs a dictionary of 395 entries with 291 sets of short and long trilingual examples. A separate benchmark contains 198 Chinese source segments and their English and Russian reference translations.
 
-[Browse the term table](data/terms.tsv) · [Download the full corpus](https://github.com/yazhan123456/tramt-terminology-corpus-full/archive/refs/heads/main.zip) · [View the project overview and reproducibility index](https://github.com/yazhan123456/tramt-terminology-corpus)
+[Browse the term table](data/terms.tsv) · [Download the full corpus](https://github.com/yazhan123456/tramt-terminology-corpus-full/archive/refs/heads/main.zip)
 
 ## Exploring one entry
 
